@@ -4,9 +4,9 @@ import Analytics from "./analytics";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.preciouswrks.com"),
-  title: "Norwegian & Danish Translator | Precious Afolabi",
+  title: "Norwegian & Danish Translator | Medical, Energy, Legal, IT | Precious Afolabi",
   description:
-    "Work directly with Precious Afolabi for Norwegian, Danish and English translation, localization, revision, MTPE and linguistic QA. Over nine years of experience.",
+    "Native Norwegian translator for medical devices, energy and offshore, IT and software, legal and maritime content. Norwegian, Danish and English translation, MTPE, LQA and AI language evaluation. 9+ years.",
   alternates: {
     canonical: "/",
   },
@@ -33,7 +33,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head><link rel="preload" href="/fonts/NordicSans.woff2" as="font" type="font/woff2" crossOrigin="anonymous"/><link rel="preload" href="/fonts/NordicSerif.woff2" as="font" type="font/woff2" crossOrigin="anonymous"/></head>
-      <body><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.preciouswrks.com/#website",url:"https://www.preciouswrks.com/",name:"PreciousWrks",alternateName:"Precious Afolabi",publisher:{"@id":"https://www.preciouswrks.com/#person"}},{"@type":"Person","@id":"https://www.preciouswrks.com/#person",image:"https://www.preciouswrks.com/images/precious-portrait.webp",name:"Precious Afolabi",url:"https://www.preciouswrks.com/",jobTitle:"Freelance Nordic Localization Specialist",knowsLanguage:["Norwegian","Danish","English"],sameAs:["https://www.linkedin.com/in/precious-afolabi-989084284/","https://www.proz.com/translator/4615033"],description:"Norwegian and Danish translation and localization across technical, medical and digital content."}]})}}/>{children}<Analytics /></body>
+      <body><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.preciouswrks.com/#website",url:"https://www.preciouswrks.com/",name:"PreciousWrks",alternateName:"Precious Afolabi",publisher:{"@id":"https://www.preciouswrks.com/#person"}},{"@type":"Person","@id":"https://www.preciouswrks.com/#person",image:"https://www.preciouswrks.com/images/precious-portrait.webp",name:"Precious Afolabi",url:"https://www.preciouswrks.com/",jobTitle:"Freelance Nordic Localization Specialist",knowsLanguage:["Norwegian","Danish","English"],sameAs:["https://www.linkedin.com/in/precious-afolabi-989084284/","https://www.proz.com/translator/4615033"],description:"Norwegian and Danish translation and localization across technical, medical and digital content.",knowsAbout:["Medical device translation","MDR and IVDR documentation","Energy and offshore translation","HSE documentation","Software localization","Legal and regulatory translation","Maritime and shipping translation","Game localization","Linguistic quality assurance","Machine translation post-editing","AI language evaluation"],hasCredential:[{"@type":"EducationalOccupationalCredential",name:"Professional Certification in Modern Localization & AI QA",recognizedBy:{"@type":"Organization",name:"Alconost Academy"},url:"https://academy.alconost.com/verify/MLAI-2026-GEVRXGGN"},{"@type":"EducationalOccupationalCredential",name:"Linguistic AI Certification Training",recognizedBy:{"@type":"Organization",name:"RWS"}}]},{"@type":"ProfessionalService","@id":"https://www.preciouswrks.com/#service",name:"PreciousWrks",url:"https://www.preciouswrks.com/",email:"freelance@preciouswrks.com",founder:{"@id":"https://www.preciouswrks.com/#person"},serviceType:["Translation","Localization","Revision","MTPE","Linguistic QA","Subtitling","Transcription","AI language evaluation"],availableLanguage:["Norwegian","Danish","English"]}]})}}/>{children}<Analytics /></body>
     </html>
   );
 }
